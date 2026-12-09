@@ -9,8 +9,28 @@
 <link>https://www.contentiousgatherings.se/</link>
 <atom:link href="https://www.contentiousgatherings.se/index.xml" rel="self" type="application/rss+xml"/>
 <description></description>
-<generator>quarto-1.9.38</generator>
-<lastBuildDate>Mon, 29 Jun 2026 00:00:00 GMT</lastBuildDate>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Wed, 11 Nov 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Hur kodar man en protest? Reflektioner från projektets amanuenser</title>
+  <dc:creator>Ellen Bengtsson och David Henderup Larsson</dc:creator>
+  <link>https://www.contentiousgatherings.se/blog/davidellen.html</link>
+  <description><![CDATA[ 
+
+
+
+
+<p><strong>Från oktober 2025 har vi arbetat som amanuenser</strong> inom projektet De stridbara svenskarna. Vår roll har inneburit främst handkodning av digitiserat tidningsmaterial, datatvätt samt annotering av data. Utöver att läsa underliga annonser för mirakelkurer och uppenbart påhittade nyheter om bland annat manna som faller från himlen har vi hanterat petitioner, demonstrationer, upplopp och folkmöten. Vi har kodat samtliga upplagor av Stockholms dagblad och Aftonbladet åren 1848 och 1831. Kodningen har vi utfört utifrån en kodbok där gränsdragningar och definitioner för projektet har varit fastställda.</p>
+<p>En lärdom från arbetet var vikten av historisk kontext för att bedöma protesthändelser. Ett exempel kommer från händelserna kring Marsoroligheterna i Stockholm 1848. Den 19e mars bjuder krögerskan Fredrika Carlsson på brännvin i sin krog på Kolmätaregränden och enligt vittne har hon yttrat att “Det är betalt förut: det är medborgarebrännvin”. Utan kunskap om den historiska och politiska kontexten kring hennes uttalande riskerar läsaren att undra varför detta är en protesthändelse. I den politiska kontexten kring Marsoroligheterna kunde ordet medborgare däremot få en betydelse som gjorde uttalandet betydligt mindre oskyldigt. Frågan blev därför om Carlssons yttrande skulle förstås som ett politiskt ställningstagande och därför agera anspråk enligt projektets definition. Under oroligheterna agerade ordet medborgare som ett politiskt laddat begrepp, ett plakat som enligt Aftonbladet spreds kring staden proklamerade att “5000 MEDBORGARE samlas i afton på Brunkeberg. Lefve reformen! Allmän valrätt!” I kontext av detta och av annan rapportering om oroligheterna framstår därför Carlssons agerande som en form av politisk protest och vi valde att koda där utefter. Att just brännvinet uppmärksammas är också intressant mot bakgrund av hur oroligheterna framställdes i pressen, där berusning och oordning användes för att beskriva och förklara upploppsmakarnas agerande. Dessa olika framställningar av upploppsmakarna som förekom i tidningarna inspirerade oss till vidare läsning och forskning i ämnet, något vi ofta upplevde vid närläsning av det historiska materialet.</p>
+<p>I vårt arbete med kodning fick vi hantera många svåra fall som inte passade in i någon kategori. Projektet ämnar undersöka en lång period, 1820–1939. Under denna tid förändrades den svenska pressen kraftigt, och detsamma gäller hur politik gjordes. Aftonbladet år 1848 bestod exempelvis till stor del av utdrag från riksdagsprotokoll medan tidningen på 1920-talet delar mer likheter med en modern dagstidning till formen. I vår läsning av tidningarna från 1840-talet identifierade vi mest petitioner, några upplopp, någon manifestation men få arbetsnedläggelser eller demonstrationståg. Det tidiga 1900-talets politiska värld läst genom tidningssidorna såg mycket annorlunda ut till följd av folkrörelsernas och i synnerhet arbetarrörelsens framväxt. Där var folkmöten och strejker vardagsmat. Därför blev det en utmaning att använda samma kategorier för tidningsmaterial från det tidiga 1800-talet som för senare perioder, då både pressen och formerna för politiskt handlande såg annorlunda ut. Detta medförde att arbetet utfördes bättre i lag då vi kunde diskutera, oss amanuenser emellan, och dra nytta av vår kunskap om den historiska kontexten när vi dömde gränsfall. I slutändan blev arbetet med kodningen en påminnelse om hur beroende kvantitativ forskning är av kvalitativa bedömningar, historisk kontextualisering och gemensamma resonemang.</p>
+
+
+
+ ]]></description>
+  <guid>https://www.contentiousgatherings.se/blog/davidellen.html</guid>
+  <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://www.contentiousgatherings.se/assets/images/Aftonbladet 20 mars 1848.png" medium="image" type="image/png" height="187" width="144"/>
+</item>
 <item>
   <title>De stridbara svenskarna på Svenska Historikermötet</title>
   <dc:creator>Magnus Olofsson</dc:creator>
@@ -52,7 +72,7 @@
  ]]></description>
   <guid>https://www.contentiousgatherings.se/blog/fran_databas_till_kval.html</guid>
   <pubDate>Wed, 24 Jun 2026 00:00:00 GMT</pubDate>
-  <media:content url="https://www.contentiousgatherings.se/assets/images/Tidning.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://www.contentiousgatherings.se/assets/images/Tidning.jpg" medium="image" type="image/jpeg" height="181" width="144"/>
 </item>
 <item>
   <title>Contested Streets</title>
@@ -280,7 +300,7 @@ främ"></p>
  ]]></description>
   <guid>https://www.contentiousgatherings.se/blog/ESSHC_2025.html</guid>
   <pubDate>Wed, 09 Apr 2025 00:00:00 GMT</pubDate>
-  <media:content url="https://www.contentiousgatherings.se/assets/images/2025_ESSHC.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://www.contentiousgatherings.se/assets/images/2025_ESSHC.jpg" medium="image" type="image/jpeg" height="108" width="144"/>
 </item>
 <item>
   <title>De Stridbara Svenskarnas Första Konferens!</title>
@@ -300,7 +320,7 @@ främ"></p>
  ]]></description>
   <guid>https://www.contentiousgatherings.se/blog/first_conference.html</guid>
   <pubDate>Fri, 15 Nov 2024 00:00:00 GMT</pubDate>
-  <media:content url="https://www.contentiousgatherings.se/assets/images/2024_DH6SWE_kuben.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://www.contentiousgatherings.se/assets/images/2024_DH6SWE_kuben.jpg" medium="image" type="image/jpeg" height="192" width="144"/>
 </item>
 <item>
   <title>Projektstart!</title>
