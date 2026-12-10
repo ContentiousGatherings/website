@@ -1,0 +1,16 @@
+---
+title: From Archive to Dataset. Uppsala workshop on coding contention with new methods
+author: Magnus Olofsson
+date: 2026-11-18
+image: /assets/images/Uppsalaworkshopen moddad.jpg
+---
+
+**Workshop i Uppsala**
+
+Två mestadels soliga dagar i slutet av maj deltog De stridbara svenskarna på en workshop i Uppsala arrangerad av Katrin Uba och Jenny Jansson. Temat var “From Archive to Dataset: Uppsala workshop on coding contention with new methods”. Workshopen samlade ett tjugotal forskare och arkivarier från Tyskland, Sverige, Spanien, Nederländerna, USA och Luxemburg som på olika sätt arbetar med att digitalisera källmaterial eller extrahera protesthändelser ur digitaliserade källor. 
+
+Vår presentation – som hölls av Mathias Johansson – gav översikt över vårt projekts vetenskapliga och praktiska utgångspunkter och en lägesrapport över var vi står när det gäller vår pipeline och datainsamling. De kommentarer vi fick kretsade främst till källmaterialet, alltså Svenska tidningars korpus av digitiserade tidningar, och dess svagheter och styrkor, inte minst kring frågan om validitet, som kommer att bli viktig när vår datainsamling är klar. 
+
+En av deltagarna menade att när man som vi i rummet alla gör arbetar med tidningsmaterial, så måste man i någon mån bli mediahistoriker. Fullfjädrade sådana behöver vi knappast bli allihopa, men klart är att man behöver ha en grundläggande förståelse för tidningarna innehåll och tidningsmarknadens förändring för att kunna tolka den insamlade datan. Frågan är inte bara vilka protester som ägde rum, utan också vilka som hade möjlighet att bli synliga i det tidningsmaterial som i dag utgör vår viktigaste källa. Skillnader i presslandskapets geografiska täckning riskerar att skapa mönster i datan som inte nödvändigtvis speglar förändringar i protestaktiviteten som sådan. 
+
+Sådana frågor stod i centrum för många av workshopens diskussioner. För vår del blev det tydligt att arbetet med att identifiera protesthändelser inte kan skiljas från arbetet med att förstå de källor som protesterna hämtas ur. Att bygga en databas innebär inte bara att samla in data, utan också att fortlöpande fördjupa sig i det underliggande källmaterialets begränsningar, skevheter och representativitet. 
