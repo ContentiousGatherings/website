@@ -1,7 +1,16 @@
 [
   {
+    "listing": "/members.html",
+    "items": [
+      "/members/magnus_olofsson.html",
+      "/members/andres_brinkpinto.html",
+      "/members/mathias_johansson.html"
+    ]
+  },
+  {
     "listing": "/index.html",
     "items": [
+      "/blog/Uppsalaworkshopen.html",
       "/blog/davidellen.html",
       "/blog/De stridbara svenskarna på Svenska Historikermötet.html",
       "/blog/fran_databas_till_kval.html",
@@ -12,14 +21,6 @@
       "/blog/ESSHC_2025.html",
       "/blog/first_conference.html",
       "/blog/project_start.html"
-    ]
-  },
-  {
-    "listing": "/members.html",
-    "items": [
-      "/members/magnus_olofsson.html",
-      "/members/andres_brinkpinto.html",
-      "/members/mathias_johansson.html"
     ]
   }
 ]
